@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <title>MUCHI SMITH</title>
+    <link rel="stylesheet" href="./css/smith.css" />
+  </head>
+  <body>
+    <div class="main-screen">
+      <div class="main-header">
+        <div class="title">ムチちゃんのかじやさん</div>
+      </div>
+      <div class="main-body">
+        <div class ="status">
+          <div class="status-title title">すてーたす</div>
+          <hr />
+          <div class="status-container">
+            <div class="status-content" id="label-money">おかね</div>
+            <div class="status-content2 status-number" style="width: 130px;" id="money"></div>
+          </div>
+          <div class="status-container">
+            <div class="status-content">こうせき</div>
+            <div class="status-content2"></div>
+          </div>
+          <div class="status-container">
+            <div class="status-key">L</div>
+            <div class="status-value status-number" id="low-ore"></div>
+            <div class="status-key">M</div>
+            <div class="status-value status-number" id="middle-ore"></div>
+            <div class="status-key">H</div>
+            <div class="status-value status-number" id="high-ore"></div>
+          </div>
+          <div class="status-container">
+            <div class="status-content" id="label-metal">てつ</div>
+            <div class="status-content2 status-number" id="metal"></div>
+          </div>
+        </div>
+        <div class ="command">
+          <div class="title">こまんど</div>
+          <hr />
+          <div class="command-button" id="dig">はっくつ</div>
+          <div class="command-button" id="metallurgy-low">やきん(L)</div>
+          <div class="command-button" id="metallurgy-middle">やきん(M)</div>
+          <div class="command-button" id="metallurgy-high">やきん(H)</div>
+          <div class="command-button" id="forging">たんぞう</div>
+          <div class="command-button" id="load">ろーど</div>
+          <div class="command-button" id="save">せーぶ</div>
+        </div>
+      </div>
+      <div class="message-container">
+        <div class="title-left">めっせーじ</div>
+        <div class="message" id="message"></div>
+      </div>
+      <div class="tips" id="tips"></div>
+    </div>
+    <dialog class="dialog" id="load-dialog">
+      <div class="dialog-element">せーぶ01</div>
+      <div class="dialog-element">せーぶ02</div>
+      <div class="dialog-element">せーぶ03</div>
+      <div class="dialog-element">せーぶ04</div>
+      <div class="dialog-element">せーぶ05</div>
+      <div class="dialog-element">せーぶ06</div>
+      <div class="dialog-element">せーぶ07</div>
+      <div class="dialog-element">せーぶ08</div>
+      <div class="dialog-element">せーぶ09</div>
+      <div class="dialog-element">せーぶ10</div>
+      <div id="load-dialog-cancel">きゃんせる</div>
+    </dialog>
+    <dialog class="dialog" id="save-dialog">
+      <div class="dialog-element">せーぶ01</div>
+      <div class="dialog-element">せーぶ02</div>
+      <div class="dialog-element">せーぶ03</div>
+      <div class="dialog-element">せーぶ04</div>
+      <div class="dialog-element">せーぶ05</div>
+      <div class="dialog-element">せーぶ06</div>
+      <div class="dialog-element">せーぶ07</div>
+      <div class="dialog-element">せーぶ08</div>
+      <div class="dialog-element">せーぶ09</div>
+      <div class="dialog-element">せーぶ10</div>
+      <div id="save-dialog-cancel">きゃんせる</div>
+    </dialog>
+    <script src="./js/smith.js"></script>
+  </body>
+</html>
+<!--
+# TODO
+
+- ラベルの左にアイコンをつける
+- ラベルのTIPSに対応する
+- コマンドの左にアイコンをつける
+- コマンドのTIPSに対応する
+
+-->

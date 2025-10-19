@@ -1,0 +1,120 @@
+.main-screen {
+  width: 640px;
+  height: 480px;
+  border: solid black;
+  background-image: url('../img/muchichan.png');
+  background-repeat: no-repeat;
+  background-position-x: 200px;
+  background-position-y: 50px;
+}
+
+.main-header {
+  margin-top: 25px;
+}
+
+.title {
+  text-align: center;
+  font-weight: bold;
+}
+
+.title-left {
+  font-weight: bold;
+}
+
+.main-body {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.status {
+  background-color: rgba(0, 0, 255, 0.3);
+  margin-top: -50px;
+  margin-left: 10px;
+  width: 250px;
+}
+
+.status-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.status-number {
+  text-align: right;
+}
+
+.status-title {
+  flex: 0 0 250px;
+}
+
+.status-content {
+  flex: 0 0 75px;
+  margin-left: 5px;
+}
+
+.status-content2 {
+  flex: 0 0 145px;
+}
+
+.status-content4 {
+  flex: 0 0 245px;
+  margin-left: 5px;
+}
+
+.status-key {
+  width: 20px;
+  margin-left: 5px;
+}
+
+.status-value {
+  width: 45px;
+  margin-left: 5px;
+}
+
+.command {
+  background-color: rgba(0, 0, 255, 0.3);
+  margin-top: -50px;
+  margin-right: 10px;
+  width: 170px;
+}
+
+.command-button {
+  background-color: rgba(255, 255, 255, 0.3);
+  margin-top: 5px;
+  margin-left: 5px;
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+
+.message-container {
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.message {
+  background-color: rgba(0, 0, 255, 0.3);
+  width: 620px;
+  height: 100px;
+  overflow: scroll;
+}
+
+.tips {
+  margin-top: 10px;
+  margin-left: 10px;
+  background-color: rgba(0, 0, 255, 0.3);
+  width: 620px;
+  height: 30px;
+}
+
+.dialog {
+  margin-top: -400px;
+  background-color: rgba(127, 127, 255, 1);
+}
+
+.dialog-element {
+  margin-top: 5px;
+  margin-left: 5px;
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
